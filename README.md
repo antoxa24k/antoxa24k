@@ -1,4 +1,10 @@
-## Hi there 👋
+## Hi, ich bin Anton 👋
+
+Ich möchte beruflich in die IT und lerne gerade Full-Stack-Entwicklung.
+
+- 💻 Aktuell: HTML, CSS und JavaScript
+- 🎯 Ziel: ein Einstieg in die Softwareentwicklung
+- 🎸 Nebenbei: Musik mit meiner Band Coverent
 
 <!--
 **antoxa24k/antoxa24k** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
